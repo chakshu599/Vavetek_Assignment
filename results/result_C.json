@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "C",
+  "request": "Find three routes and recommend the shortest.",
+  "status": "infeasible",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 9,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "wall"
+    ]
+  },
+  "routes": [],
+  "recommended_route_id": null,
+  "attempts": 1,
+  "max_attempts": 12,
+  "explanation": "No valid route exists (proven infeasibility) after 1 attempt(s) under altitude <= 9 m, clearance >= 0.5 m, distance <= 30 m: Obstacle wall inflated by clearance 0.5 m spans the whole allowed cross-section (every allowed point of the x-slab 4..6 is within 0.000 m < 0.5 m of it, cross-section axes y,z), so every start-to-goal path must violate clearance.",
+  "rejected_routes": [
+    {
+      "id": "X1",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    }
+  ],
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacle wall inflated by clearance 0.5 m spans the whole allowed cross-section (every allowed point of the x-slab 4..6 is within 0.000 m < 0.5 m of it, cross-section axes y,z), so every start-to-goal path must violate clearance"
+  }
+}

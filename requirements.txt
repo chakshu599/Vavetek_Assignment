@@ -1,0 +1,3 @@
+# No third-party runtime dependencies: Python 3.10+ standard library only.
+# Optional, only for external JSON-schema validation of results:
+# jsonschema>=4.0
